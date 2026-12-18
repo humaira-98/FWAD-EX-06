@@ -1,35 +1,96 @@
-EX-6 Design of a Standard Calculator
+# Ex.No:06 JavaScript Calculator
+## Date: 7/12/2026
+## AIM
 
-AIM:
+To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
 
-To design a web application for a standard calculator with minimum five operations using JavaScript.
+## ALGORITHM
 
-AIM:
-To design a web application for a standard calculator with minimum of five operations using JavaScript.
+1. Create an HTML page to design the calculator interface.
+2. Create a display field to show the numbers and calculation results.
+3. Create buttons for digits from 0 to 9 and arithmetic operators.
+4. Use CSS to arrange and style the calculator buttons and display.
+5. Write JavaScript functions to handle button clicks.
+6. Store the entered numbers and operators in the calculator display.
+7. Use JavaScript to evaluate the arithmetic expression.
+8. Display the calculated result on the calculator screen.
+9. Provide a clear button to reset the calculator.
+10. Test the calculator with different arithmetic operations.
 
-DESIGN STEPS:
+## PROGRAM
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Calculator</title>
+  <style>
+    .calculator { width: 220px; margin: 40px auto; }
+    #display { width: 100%; height: 40px; font-size: 20px; text-align: right; }
+    .keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin-top: 5px; }
+    button { height: 40px; font-size: 18px; }
+  </style>
+</head>
+<body>
+  <div class="calculator">
+    <input type="text" id="display" readonly>
 
-Step 1:
-Clone the github repository.
+    <div class="keys">
+      <button onclick="press('7')">7</button>
+      <button onclick="press('8')">8</button>
+      <button onclick="press('9')">9</button>
+      <button onclick="press('/')">/</button>
 
-Step 2:
-Change settings.py file to allow request from all hosts.
+      <button onclick="press('4')">4</button>
+      <button onclick="press('5')">5</button>
+      <button onclick="press('6')">6</button>
+      <button onclick="press('*')">*</button>
 
-Step 3:
-Use CSS to create attractive colors.
+      <button onclick="press('1')">1</button>
+      <button onclick="press('2')">2</button>
+      <button onclick="press('3')">3</button>
+      <button onclick="press('-')">-</button>
 
-Step 4:
-Write a JavaScript program to implement five different operations.
+      <button onclick="press('0')">0</button>
+      <button onclick="press('.')">.</button>
+      <button onclick="calculate()">=</button>
+      <button onclick="press('+')">+</button>
 
-Step 5:
-Validate the HTML and CSS code.
+      <button onclick="clearDisplay()">C</button>
+    </div>
+  </div>
 
-Step 6:
-Publish the website in Localhost.
+  <script>
+    function press(value) {
+      document.getElementById("display").value += value;
+    }
 
-PROGRAM :
+    function calculate() {
+      var display = document.getElementById("display");
+      try {
+        display.value = eval(display.value);
+      } catch (e) {
+        display.value = "Error";
+      }
+    }
 
-OUTPUT:
+    function clearDisplay() {
+      document.getElementById("display").value = "";
+    }
+  </script>
+</body>
+</html>
+```
 
-RESULT:
-The program for designing a standard calculator using HTML, CSS, and JavaScript is executed successfully.
+
+
+
+## OUTPUT
+
+<img width="1917" height="1003" alt="Screenshot 2026-12-09 210610" src="https://github.com/user-attachments/assets/27f0466c-efd8-47bc-9b5b-07db02038ff9" />
+
+
+
+## RESULT
+
+Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
+
+
